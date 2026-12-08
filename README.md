@@ -1,10 +1,10 @@
-# Detection Engineering Lab: Detection-as-Code
+<p align="center">
+  <img src="docs/header.png" width="100%" alt="detection-engineering-lab: ATT&CK-mapped detection rules tested like software, with a CI gate on every rule. 58 / 58 test cases pass; 13 ATT&CK techniques; 10 alerts, 45-event intrusion day">
+</p>
 
-[![ci](https://github.com/Saivignesh-1177/detection-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Saivignesh-1177/detection-engineering-lab/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/Saivignesh-1177/detection-engineering-lab)](https://github.com/Saivignesh-1177/detection-engineering-lab/releases) [![license](https://img.shields.io/github/license/Saivignesh-1177/detection-engineering-lab)](LICENSE) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+**Detection rules written and tested like software: 9 ATT&CK-mapped rules for Windows, Linux and AWS CloudTrail, a small Sigma-inspired engine, and a CI gate that fails if any rule misses its true positive or fires on its true negative.** 58 of 58 test cases pass; a 45-event intrusion day gives 10 alerts and nothing else.
 
-Detection rules written and tested like software: 9 ATT&CK-mapped rules for Windows, Linux and AWS CloudTrail,
-a small Sigma-inspired engine to run them, and a CI gate that fails if any rule misses its true positive or
-fires on its true negative.
+[![CI](https://github.com/Saivignesh-1177/detection-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Saivignesh-1177/detection-engineering-lab/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/Saivignesh-1177/detection-engineering-lab)](https://github.com/Saivignesh-1177/detection-engineering-lab/releases) [![license](https://img.shields.io/github/license/Saivignesh-1177/detection-engineering-lab)](LICENSE)
 
 <img src="docs/demo/attack-coverage.svg" width="620" alt="ATT&CK coverage: 13 techniques in 7 of 12 tactics, 58 of 58 test cases pass">
 
